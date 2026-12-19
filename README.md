@@ -24,6 +24,7 @@ La boutique utilisait un carnet à souches. Le gérant voulait :
 ## Fonctionnalités
 
 - **Facture fidèle au modèle papier** : format A5, logo, en-tête, tableau de 15 lignes, mentions légales. L'impression tient sur une seule page A5.
+- **Cachet électronique** : le cachet de l'entreprise, redessiné en version vectorielle, est apposé automatiquement sur la signature du gérant de chaque facture (écran, impression, PDF et image).
 - **Calculs automatiques** : prix total par ligne, total, reste à payer, et **montant en toutes lettres** en français (« Sept millions francs guinéens »). Gère les règles du français : quatre-vingts, cents, mille invariable, millions, milliards.
 - **Tout reste modifiable à la main** : un montant corrigé à la main n'est plus écrasé par le calcul, sauf si ses valeurs de départ changent.
 - **Deux affichages** :

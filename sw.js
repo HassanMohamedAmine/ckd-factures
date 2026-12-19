@@ -1,6 +1,6 @@
 // Mode hors-ligne : l'application garde une copie d'elle-même sur le téléphone.
 // Changer le numéro de version à chaque mise à jour du site.
-const CACHE = 'ckd-factures-v4';
+const CACHE = 'ckd-factures-v5';
 const FICHIERS = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png',
   './icone-192.png', './icone-512.png', './icone-maskable-512.png'];
 
